@@ -2,6 +2,8 @@
 
 Database of Topographical Objects (BDOT10k) GIS mapping tool. It parses state topographic database models and maps spatial coordinates directly to BIM/CAD geometry systems.
 
+* **Target Framework:** `netstandard2.0`
+
 ### 🔗 Dependencies
 *   [DiGi.Core](https://github.com/ZiolkowskiJakub/DiGi.Core/wiki)
 *   [DiGi.Geometry](https://github.com/ZiolkowskiJakub/DiGi.Geometry/wiki)

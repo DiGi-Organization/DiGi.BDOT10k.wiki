@@ -1,5 +1,3 @@
-# DiGi.BDOT10k Wiki
-
 Database of Topographical Objects (BDOT10k) GIS mapping tool. It parses state topographic database models and maps spatial coordinates directly to BIM/CAD geometry systems.
 
 * **Target Framework:** `netstandard2.0`
